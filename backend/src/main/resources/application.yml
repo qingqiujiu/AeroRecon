@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: aerorecon-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/aerorecon}
+    username: ${DB_USERNAME:aerorecon}
+    password: ${DB_PASSWORD:aerorecon}
+  flyway:
+    enabled: true
+  jackson:
+    default-property-inclusion: non_null
+
+app:
+  ai:
+    model-name: ${AI_MODEL_NAME:mock-reconciliation-analyst}
+
